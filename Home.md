@@ -6,6 +6,8 @@
 
 一个强大的Minecraft Paper服务器插件，允许您按设定的时间间隔自动执行命令。
 
+[:gb: English](README-en.md) | [:fr: Français](README-fr.md) | [:es: Español](README-es.md) | [:ru: Русский](README-ru.md) | [:sa: العربية](README-ar.md)
+
 ## 🌟 功能特性
 
 - ⏰ **定时命令执行** - 按指定时间间隔自动执行Minecraft命令
@@ -15,6 +17,7 @@
 - 🛡️ **权限系统** - 细粒度的权限控制
 - 🔄 **热重载** - 支持配置文件热重载，无需重启服务器
 - 📊 **实时监控** - 查看所有定时任务的状态和详情
+- 📝 **多语言支持** - 可以随时切换使用语言
 
 ## 📋 系统要求
 
@@ -39,6 +42,7 @@
 /ontimecommand <子命令> [参数...] - 管理定时命令（别名：/otc）
 /seecommand - 查看所有定时命令列表
 /reloadotc - 重新加载所有配置文件
+/otcsetlang <子命令> -切换服务器该插件使用语言 
 ```
 
 #### 子命令详解
@@ -201,9 +205,3 @@ src/
 ## 🙏 致谢
 
 感谢所有为这个项目做出贡献的开发者和用户！
-
----
-
-<p align="center">
-  Made by VoyagerStar
-</p>
